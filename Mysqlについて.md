@@ -10,7 +10,7 @@ brew install mysql
 mysql.server start # start mysqld
 mysql.server stop  # stop  mysqld
 mysql -uroot       # デフォルトパスワードは無し
-alter user root@localhost identified by 'rttn' # rootに適当なパスワードを設定する
+alter user root@localhost identified by 'hoge' # rootに適当なパスワードを設定する
 create database enzemi # エンゼミ用データベースを作る
 ```
 ## Windowsの場合
