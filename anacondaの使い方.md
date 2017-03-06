@@ -7,8 +7,8 @@ $ conda info -e
 ----------[表示内容]----------
 # conda environments:
 #
-Py3D                  *  /Users/daikihisazawa/.pyenv/versions/miniconda3-4.0.5/envs/Py3D
-root                     /Users/daikihisazawa/.pyenv/versions/miniconda3-4.0.5
+Py3D                  *  /Users/*/.pyenv/versions/miniconda3-4.0.5/envs/Py3D
+root                     /Users/*/.pyenv/versions/miniconda3-4.0.5
 ```
 -----------------------------
 `*`がついている環境が現在選択されている環境
