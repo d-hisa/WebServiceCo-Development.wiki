@@ -37,7 +37,7 @@ $ source PYENV_ROOT/versions/minicondaX-X.X.X/bin/activate ENV_NAME
 alias condaactivate='source ~/.pyenv/versions/miniconda3-4.0.5/bin/activate $1'
 
 [使い方]
-`condaactivate django_env`
+$ condaactivate django_env
 ```
 ### 仮想環境を無効化（ディアクティベート）する
 ```bash
