@@ -17,15 +17,15 @@ $ brew install mariadb
 
 ## Initial settings
 ```bash
-# DBの初期化。必須ではない
+# DBの初期化
 $ mysql_install_db
-# 初期設定をインタラクティブに行う。
+# 対話処理で初期設定
 $ mysql_secure_installation
 ~
 Enter current password for root (enter for none):    #### Enter
 Set root password? [Y/n] Y    #### yes
 New password:hoge                 #### any password
-Re-enter new password:hgoe        #### re-enter password
+Re-enter new password:hoge        #### re-enter password
 ~
 Remove anonymous users? [Y/n] Y        #### yes
 ~
