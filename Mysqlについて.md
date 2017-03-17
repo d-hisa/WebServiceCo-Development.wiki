@@ -27,7 +27,7 @@ M&Eでやっているので割愛
 ## DjangoでMysqlを使うには
 mysqlを使うモジュールが必要。conda環境では、
 ```bash
-conda install pymsql
+conda install pymysql
 ```
 でおｋ。
 `runserver`したときにそんなパッケージねーよ的エラーが出たら`manage.py`の頭の方に
